@@ -2,6 +2,7 @@
 <html>
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="citation_title" content="Magic Paper">
     <meta name="citation_author" content="Nielsen, Michael">
     <meta name="citation_publication_date" content="2017">
@@ -15,6 +16,7 @@
         padding: 0;
         margin: 15px 30% 20px 5%;
         max-width: 660px;
+        overflow-wrap: break-word;
       }
       h1 {
         font: 48px Helvetica;
@@ -40,6 +42,46 @@
 
       .marginnote a {
         font-size: small;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+
+      @media (max-width: 760px) {
+        body {
+          margin: 15px 5% 20px 5%;
+          font-size: 18px;
+        }
+        h1 {
+          font-size: 36px;
+        }
+        h3 {
+          font-size: 26px;
+        }
+        a {
+          font-size: 18px;
+        }
+        .marginnote {
+          position: static !important;
+          width: auto !important;
+          left: auto !important;
+          display: block;
+          font-size: 14px;
+          margin: 0.5em 0;
+        }
+        .marginnote a {
+          font-size: 14px;
+        }
+        iframe {
+          height: auto;
+          aspect-ratio: 16 / 9;
+        }
       }
     </style>
 
