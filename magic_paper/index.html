@@ -30,7 +30,6 @@
         opacity: 0.8;
       }
       a {
-        font: 24px Georgia;
         opacity: 0.8;
         text-decoration: none;
       }
@@ -38,10 +37,6 @@
         position: absolute;
         font-size: small;
         opacity: 0.8;
-      }
-
-      .marginnote a {
-        font-size: small;
       }
 
       img {
@@ -54,6 +49,7 @@
       }
 
       @media (max-width: 760px) {
+        /* For small viewports, like phones */
         body {
           margin: 15px 5% 20px 5%;
           font-size: 18px;
@@ -64,19 +60,13 @@
         h3 {
           font-size: 26px;
         }
-        a {
-          font-size: 18px;
-        }
         .marginnote {
           position: static !important;
           width: auto !important;
           left: auto !important;
           display: block;
           font-size: 14px;
-          margin: 0.5em 0;
-        }
-        .marginnote a {
-          font-size: 14px;
+          margin: 0.5em 2em;
         }
         iframe {
           height: auto;
